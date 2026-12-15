@@ -17,7 +17,7 @@
 - 🎓 CSE student at **Northern University Bangladesh (NUB)**
 - 📱 **Flutter App Developer** — Dart, Firebase, REST API
 - 🌐 Building web platforms with **Node.js, Express, MongoDB, JavaScript & TypeScript**
-- 💡 Founder/builder of **Shekhai**, **Khujedei** and **Study Room**
+- 💡 Working on **Shekhai**, **Khujedei** and **Study Room** — learning, local search & study platforms for Bangladesh
 - 🎯 Interested in edtech, local services, and products made for Bangladesh
 - 📫 Reach me: **rayhan01787@gmail.com**
 
