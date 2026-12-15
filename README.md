@@ -17,18 +17,19 @@
 - 🎓 CSE student at **Northern University Bangladesh (NUB)**
 - 📱 **Flutter App Developer** — Dart, Firebase, REST API
 - 🌐 Building web platforms with **Node.js, Express, MongoDB, JavaScript & TypeScript**
-- 💡 Working on **Shekhai**, **Khujedei** and **Study Room** — learning, local search & study platforms for Bangladesh
+- 💡 I build e-commerce, travel and management apps — see my repositories below
 - 🎯 Interested in edtech, local services, and products made for Bangladesh
 - 📫 Reach me: **rayhan01787@gmail.com**
 
-## 🌟 What I'm Building
+## 🌟 Featured Projects
 
 | Project | What it does |
 |---|---|
-| 🎓 **[Shekhai](https://shekhai.com)** | Online learning & trainer marketplace — learn skills live, or teach from home and earn |
-| 🔍 **[Khujedei](https://khujedei.com)** | Local search directory for Bangladesh — find hotels, doctors, restaurants & shops near you |
-| 📚 **Study Room** | Study app for primary students — photo-to-maths solution, NCTB maths, AI tutor & live classes |
 | 🎟️ **ByteCraft** | Smart event ticketing & QR-based access verification system for university events |
+| 🛍️ **[Luxe-BD-E-Commerce](https://github.com/rayhanappdev/Luxe-BD-E-Commerce)** | E-commerce web app built with TypeScript |
+| ✈️ **[Travel-App](https://github.com/rayhanappdev/Travel-App)** | Travel app built with Flutter & Dart |
+| 🏠 **[mern-estate](https://github.com/rayhanappdev/mern-estate)** | Real-estate web app on the MERN stack |
+| 🎓 **[School-Management-System](https://github.com/rayhanappdev/School-Management-System)** | School management system built with TypeScript |
 
 ## 🛠️ Tech Stack
 
